@@ -6,6 +6,10 @@
 地元が大好き  
 水をいっぱい飲みます
 
-## Portfolio
+## more
 
 [ボートフォリオ](https://kento.tech/)
+
+## 個人開発
+
+[Desktop付箋アプリ ppin](https://ppin.localeap.jp/)
